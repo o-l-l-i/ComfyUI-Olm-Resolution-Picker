@@ -62,3 +62,12 @@
 624x832: portrait (3:4)
 960x544: widescreen (16:9)
 544x960: portrait (9:16)
+
+-- Qwen image
+1328x1328: square (1:1)
+1664x928: widescreen (16:9)
+928x1664: portrait (9:16)
+1472x1104: landscape (4:3)
+1104x1472: portrait (3:4)
+1584x1056: landscape (3:2)
+1056x1584: portrait (2:3)
