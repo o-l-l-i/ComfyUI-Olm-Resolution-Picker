@@ -44,6 +44,8 @@
 -- Wan 2.1
 1280x720: widescreen (16:9)
 832x480: widescreen (16:9)
+720x1280: portrait (9:16)
+480x832: portrait (9:16)
 
 -- LTX Video
 1280x720: widescreen (16:9)
